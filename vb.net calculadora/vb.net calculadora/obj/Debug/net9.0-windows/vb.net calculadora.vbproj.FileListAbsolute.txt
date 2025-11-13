@@ -1,0 +1,34 @@
+C:\Users\Lorenzo\source\repos\vb.net calculadora\vb.net calculadora\bin\Debug\net9.0-windows\vb.net calculadora.exe
+C:\Users\Lorenzo\source\repos\vb.net calculadora\vb.net calculadora\bin\Debug\net9.0-windows\vb.net calculadora.deps.json
+C:\Users\Lorenzo\source\repos\vb.net calculadora\vb.net calculadora\bin\Debug\net9.0-windows\vb.net calculadora.runtimeconfig.json
+C:\Users\Lorenzo\source\repos\vb.net calculadora\vb.net calculadora\bin\Debug\net9.0-windows\vb.net calculadora.dll
+C:\Users\Lorenzo\source\repos\vb.net calculadora\vb.net calculadora\bin\Debug\net9.0-windows\vb.net calculadora.pdb
+C:\Users\Lorenzo\source\repos\vb.net calculadora\vb.net calculadora\obj\Debug\net9.0-windows\vb.net_calculadora.Form1.resources
+C:\Users\Lorenzo\source\repos\vb.net calculadora\vb.net calculadora\obj\Debug\net9.0-windows\vb.net_calculadora.Resources.resources
+C:\Users\Lorenzo\source\repos\vb.net calculadora\vb.net calculadora\obj\Debug\net9.0-windows\vb.net calculadora.vbproj.GenerateResource.cache
+C:\Users\Lorenzo\source\repos\vb.net calculadora\vb.net calculadora\obj\Debug\net9.0-windows\vb.net calculadora.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lorenzo\source\repos\vb.net calculadora\vb.net calculadora\obj\Debug\net9.0-windows\vb.net calculadora.AssemblyInfoInputs.cache
+C:\Users\Lorenzo\source\repos\vb.net calculadora\vb.net calculadora\obj\Debug\net9.0-windows\vb.net calculadora.AssemblyInfo.vb
+C:\Users\Lorenzo\source\repos\vb.net calculadora\vb.net calculadora\obj\Debug\net9.0-windows\vb.net calculadora.vbproj.CoreCompileInputs.cache
+C:\Users\Lorenzo\source\repos\vb.net calculadora\vb.net calculadora\obj\Debug\net9.0-windows\vb.net calculadora.dll
+C:\Users\Lorenzo\source\repos\vb.net calculadora\vb.net calculadora\obj\Debug\net9.0-windows\refint\vb.net calculadora.dll
+C:\Users\Lorenzo\source\repos\vb.net calculadora\vb.net calculadora\obj\Debug\net9.0-windows\vb.net calculadora.pdb
+C:\Users\Lorenzo\source\repos\vb.net calculadora\vb.net calculadora\obj\Debug\net9.0-windows\vb.net calculadora.genruntimeconfig.cache
+C:\Users\Lorenzo\source\repos\vb.net calculadora\vb.net calculadora\obj\Debug\net9.0-windows\ref\vb.net calculadora.dll
+C:\Users\Admin\source\repos\vb.net calculadora\vb.net calculadora\bin\Debug\net9.0-windows\vb.net calculadora.exe
+C:\Users\Admin\source\repos\vb.net calculadora\vb.net calculadora\bin\Debug\net9.0-windows\vb.net calculadora.deps.json
+C:\Users\Admin\source\repos\vb.net calculadora\vb.net calculadora\bin\Debug\net9.0-windows\vb.net calculadora.runtimeconfig.json
+C:\Users\Admin\source\repos\vb.net calculadora\vb.net calculadora\bin\Debug\net9.0-windows\vb.net calculadora.dll
+C:\Users\Admin\source\repos\vb.net calculadora\vb.net calculadora\bin\Debug\net9.0-windows\vb.net calculadora.pdb
+C:\Users\Admin\source\repos\vb.net calculadora\vb.net calculadora\obj\Debug\net9.0-windows\vb.net_calculadora.Form1.resources
+C:\Users\Admin\source\repos\vb.net calculadora\vb.net calculadora\obj\Debug\net9.0-windows\vb.net_calculadora.Resources.resources
+C:\Users\Admin\source\repos\vb.net calculadora\vb.net calculadora\obj\Debug\net9.0-windows\vb.net calculadora.vbproj.GenerateResource.cache
+C:\Users\Admin\source\repos\vb.net calculadora\vb.net calculadora\obj\Debug\net9.0-windows\vb.net calculadora.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\source\repos\vb.net calculadora\vb.net calculadora\obj\Debug\net9.0-windows\vb.net calculadora.AssemblyInfoInputs.cache
+C:\Users\Admin\source\repos\vb.net calculadora\vb.net calculadora\obj\Debug\net9.0-windows\vb.net calculadora.AssemblyInfo.vb
+C:\Users\Admin\source\repos\vb.net calculadora\vb.net calculadora\obj\Debug\net9.0-windows\vb.net calculadora.vbproj.CoreCompileInputs.cache
+C:\Users\Admin\source\repos\vb.net calculadora\vb.net calculadora\obj\Debug\net9.0-windows\vb.net calculadora.dll
+C:\Users\Admin\source\repos\vb.net calculadora\vb.net calculadora\obj\Debug\net9.0-windows\refint\vb.net calculadora.dll
+C:\Users\Admin\source\repos\vb.net calculadora\vb.net calculadora\obj\Debug\net9.0-windows\vb.net calculadora.pdb
+C:\Users\Admin\source\repos\vb.net calculadora\vb.net calculadora\obj\Debug\net9.0-windows\vb.net calculadora.genruntimeconfig.cache
+C:\Users\Admin\source\repos\vb.net calculadora\vb.net calculadora\obj\Debug\net9.0-windows\ref\vb.net calculadora.dll
